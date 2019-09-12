@@ -1,7 +1,7 @@
 The configuration window can be opened by clicking the gear icon on the top, left corner of the main window.
 The configuration has 3 main groups:
-- **Main**
-- **Projects**
+- **Main** with general settings
+- **Projects** for adding/editing/removing monitored build projects
 - **About**
 
 Configuration can be exported and imported using the button **Import/Export**.
