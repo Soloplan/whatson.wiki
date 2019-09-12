@@ -10,3 +10,4 @@
 **Plugins**<br>
 [**Jenkins plugin**](Jenkins-plugin)<br>
 [**CruiseControl.Net plugin**](CruiseControl.Net-plugin)<br>
+[Developing a new plugin](Developing-a-new-plugin)<br>
