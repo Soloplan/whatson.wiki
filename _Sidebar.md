@@ -6,3 +6,7 @@
 [**Using configuration**](Using-configuration)<br>
 [**Main configuration**](Main-configuration)<br>
 [**Projects configuration**](Projects-configuration)<br>
+
+**Plugins**<br>
+[**Jenkins plugin**](Jenkins-plugin)
+[**CruiseControl.Net plugin**](CruiseControl.Net-plugin)
