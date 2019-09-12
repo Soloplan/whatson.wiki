@@ -8,5 +8,5 @@
 [**Projects configuration**](Projects-configuration)<br>
 
 **Plugins**<br>
-[**Jenkins plugin**](Jenkins-plugin)
-[**CruiseControl.Net plugin**](CruiseControl.Net-plugin)
+[**Jenkins plugin**](Jenkins-plugin)<br>
+[**CruiseControl.Net plugin**](CruiseControl.Net-plugin)<br>
