@@ -1,6 +1,4 @@
-[**Home**](https://github.com/Soloplan/whatson/wiki)<br>
-<br>
-
+[**Home**](https://github.com/Soloplan/whatson/wiki)<br><br>
 [**Main window**](Main-window)<br><br>
 **Configuration**<br>
 [**Using configuration**](Using-configuration)<br>
