@@ -10,3 +10,8 @@ Under the main configuration you can configure the basic settings like:
 ## Notifications
 Here you can assign default settings for notification statuses.
 - **Only if status changed**; when enabled causes that notification will be shown only is status changes from one to another which has to be active.
+- **Unstable**
+- **Failure**
+- **Success**
+- **Running**
+- **Unknown**
