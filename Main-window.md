@@ -2,6 +2,12 @@
 
 The main feature of the app is to show a build status for a project.
 Therefore, in the main window, there is a list of projects.
+
+The projects list allows instant editing. It means that you don't have to always open full configuration.
+You can delete or edit(that uses special configuration dialog mode) projects from the context menu of project item.
+You can add new projects(using wizard) or groups by hitting the plus button on the taskbar.
+You can move the projects and groups using drag&drop.
+
 The list has several columns:
 - an icon which indicates the status of the build,
 - the project name,
