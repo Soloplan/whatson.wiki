@@ -8,4 +8,5 @@
 **Plugins**<br>
 [**Jenkins plugin**](Jenkins-plugin)<br>
 [**CruiseControl.Net plugin**](CruiseControl.Net-plugin)<br>
+[**Contribution guidelines**](Contribiution)<br>
 [Developing a new plugin](Developing-a-new-plugin)<br>
